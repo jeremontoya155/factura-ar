@@ -39,7 +39,7 @@ Además **valida**: dígito verificador de los CUIT, que neto + IVA coincida con
 ## Instalación
 
 ```bash
-pip install git+https://github.com/TU_USUARIO/factura-ar
+pip install git+https://github.com/jeremontoya155/factura-ar
 ```
 
 ## Uso

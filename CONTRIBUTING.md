@@ -10,7 +10,7 @@
 ## Entorno
 
 ```bash
-git clone https://github.com/TU_USUARIO/factura-ar
+git clone https://github.com/jeremontoya155/factura-ar
 cd factura-ar
 python -m venv .venv && source .venv/bin/activate
 pip install -e ".[dev]"
